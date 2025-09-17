@@ -1,0 +1,13 @@
+logLevel: debug
+readBufferCount: 4096
+
+pathDefaults:
+  record: yes
+  recordPath: /recordings/%path/%Y-%m-%d_%H-%M-%S
+  recordSegmentDuration: 5m
+  recordDeleteAfter: 7d
+
+paths:
+  your-cam:
+    source: "rtsp://your-cam-url"
+    sourceProtocol: tcp

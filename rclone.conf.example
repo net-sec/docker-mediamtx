@@ -1,0 +1,7 @@
+[webdav]
+type = webdav
+url = https://web-dav-url
+vendor = nextcloud
+user = user
+pass = password-base64
+
